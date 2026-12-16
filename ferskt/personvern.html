@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Personvern – Ferskt</title>
-<meta name="description" content="Personvernerklæring for Ferskt. Ingen konto, varene lagres bare på enheten din.">
+<meta name="description" content="Personvernerklæring for Ferskt. Ingen konto. Varene lagres på enheten din, og bare på vår server i EU hvis du bruker delt kjøkken.">
 <!-- Kilde: docs/marketing/personvernerklaering.md. Hold de to like. -->
 <style>
   body {
@@ -30,17 +30,15 @@
 <div class="wrap">
   <a class="logo" href="./">Fersk<span>t</span></a>
 
-  <!-- TODO: Fjern denne boksen når teksten er gjennomgått. -->
-  <p class="utkast">Utkast. Ikke publiser før feltene i hakeparentes er fylt inn og teksten er gjennomgått.</p>
-
   <h1>Personvernerklæring for Ferskt</h1>
-  <p class="dato">Sist oppdatert: 9. desember 2026</p>
+  <p class="dato">Sist oppdatert: 16. desember 2026</p>
 
   <div class="kort">
     <h2>Kort fortalt</h2>
     <ul>
-      <li>Du trenger ingen konto. Vi vet ikke hvem du er.</li>
-      <li>Varene dine lagres <strong>bare på telefonen eller iPaden din</strong>. Vi har ikke tilgang til dem.</li>
+      <li>Du trenger ingen konto, e-post eller telefonnummer.</li>
+      <li>Varene dine lagres <strong>på telefonen eller iPaden din</strong>.</li>
+      <li>Bare hvis du bruker <strong>delt kjøkken</strong>, lagres varene og navnet du velger på vår server i Stockholm (EU), så de andre i kjøkkenet ser dem.</li>
       <li>Når du skanner en strekkode, sendes <strong>bare strekkodenummeret</strong> til en produktdatabase for å finne navn, bilde og pris på varen.</li>
       <li>Ingen reklame, ingen sporing, ingen salg av data.</li>
     </ul>
@@ -56,7 +54,21 @@
     <tr><td>Historikk over spist og kastet</td><td>Lokalt på enheten</td><td>For å regne ut hva du har spart</td></tr>
     <tr><td>Innstillinger for varsler</td><td>Lokalt på enheten</td><td>For å sende påminnelser</td></tr>
   </table>
-  <p>Vi som utvikler Ferskt mottar ingen av disse opplysningene. Hvis du har slått på sikkerhetskopi til iCloud, kan Apple ta vare på en kopi som del av sikkerhetskopien av enheten. Det styres av dine Apple-innstillinger og <a href="https://www.apple.com/no/legal/privacy/">Apples personvernerklæring</a>.</p>
+  <p>Bruker du ikke delt kjøkken, mottar vi ingen av disse opplysningene. Hvis du har slått på sikkerhetskopi til iCloud, kan Apple ta vare på en kopi som del av sikkerhetskopien av enheten. Det styres av dine Apple-innstillinger og <a href="https://www.apple.com/no/legal/privacy/">Apples personvernerklæring</a>.</p>
+
+  <h2>Delt kjøkken</h2>
+  <p>Delt kjøkken er valgfritt. Med det kan flere i samme husstand, for eksempel en familie eller et kollektiv, se og oppdatere de samme varene. Du blir med ved å lage et kjøkken eller skrive inn en kode du har fått av noen som alt er med.</p>
+  <p>Når du bruker delt kjøkken, lagres dette på serveren:</p>
+  <table>
+    <tr><th>Hva</th><th>Hvorfor</th></tr>
+    <tr><td>Navnet på kjøkkenet og koden for å bli med</td><td>Så andre kan bli med</td></tr>
+    <tr><td>Navnet du velger å vises med, og når du ble med</td><td>Så dere ser hvem som er med, og hvem som la inn og spiste hva</td></tr>
+    <tr><td>En tilfeldig, anonym bruker-ID</td><td>Så serveren vet hvilket kjøkken du er med i. Den lages automatisk og er ikke knyttet til navn, e-post eller Apple-ID.</td></tr>
+    <tr><td>Varene i kjøkkenet: de samme opplysningene som i tabellen over, i tillegg til hvem som eier varen, hvem som la den inn og hvem som spiste eller kastet den</td><td>Så alle i kjøkkenet ser de samme varene</td></tr>
+  </table>
+  <p>Bare de som er med i kjøkkenet, kan se varene. Serveren drives av <a href="https://supabase.com/privacy">Supabase</a>, som behandler dataene på våre vegne. Dataene lagres i et datasenter i Stockholm (EU). Som ved alle tjenester på nettet ser serveren også IP-adressen til enheten din når appen synkroniserer.</p>
+  <p>Grunnlaget for behandlingen er at den er nødvendig for å levere funksjonen du har valgt å bruke (personvernforordningen artikkel 6 nr. 1 bokstav b).</p>
+  <p><strong>Sletting:</strong> Trykk «Forlat kjøkkenet» under Innstillinger → Delt kjøkken. Da fjernes du fra kjøkkenet, og varene blir liggende på telefonen din. Varer du har lagt inn, blir værende for de andre i kjøkkenet. Når den siste forlater kjøkkenet, slettes kjøkkenet og alle varene i det fra serveren. «Slett alle data» i appen forlater også kjøkkenet. Vil du at vi sletter den anonyme bruker-ID-en din, send en e-post til <a href="mailto:adnordbo@gmail.com">adnordbo@gmail.com</a>.</p>
 
   <h2>Strekkodeoppslag</h2>
   <p>Når du skanner en vare, sender appen strekkodenummeret (EAN) til <a href="https://world.openfoodfacts.org">Open Food Facts</a>.</p>
@@ -65,7 +77,7 @@
   <p>Du kan alltid legge inn varer manuelt uten å skanne. Da sendes ingenting.</p>
 
   <h2>Kamera</h2>
-  <p>Kameraet brukes bare til å lese strekkoden mens skanneskjermen er åpen. Ingen bilder eller video lagres eller sendes. Du kan når som helst slå av kameratilgang under Innstillinger → Ferskt.</p>
+  <p>Kameraet brukes til å lese strekkoden, og til å lese datoen på pakken når du velger «Les dato fra pakken». Teksten leses på telefonen din. Bildet sendes ikke noe sted og slettes rett etter at datoen er lest. Ingen video tas opp. Du kan når som helst slå av kameratilgang under Innstillinger → Ferskt.</p>
 
   <h2>Varsler</h2>
   <p>Varsler om utløpsdato lages og vises lokalt på enheten. Vi bruker ikke push-varsler fra en server. Du kan slå av varsler under Innstillinger → Ferskt.</p>
@@ -74,23 +86,24 @@
   <ul>
     <li>Ingen analyse- eller sporingsverktøy.</li>
     <li>Ingen reklame.</li>
-    <li>Ingen deling eller salg av opplysninger til tredjeparter.</li>
-    <li>Ingen innlogging, e-post eller telefonnummer.</li>
+    <li>Ingen deling eller salg av opplysninger til tredjeparter. Supabase lagrer data for delt kjøkken på våre vegne og bruker dem ikke til noe annet.</li>
+    <li>Ingen konto, og vi ber aldri om e-post eller telefonnummer.</li>
   </ul>
 
   <h2>Hvor lenge lagres dataene?</h2>
-  <p>Til du sletter varen, eller sletter appen. Sletter du appen, slettes alle dataene på enheten.</p>
+  <p>På enheten: til du sletter varen, eller sletter appen. Sletter du appen, slettes alle dataene på enheten.</p>
+  <p>I delt kjøkken: til den siste har forlatt kjøkkenet. Slettede varer merkes som slettet, så de forsvinner fra alle telefonene, og fjernes helt når kjøkkenet slettes.</p>
 
   <h2>Dine rettigheter</h2>
-  <p>Etter personvernforordningen (GDPR) har du blant annet rett til innsyn, retting og sletting. Siden vi ikke har opplysninger om deg, gjør du dette selv i appen (rediger eller slett varer) eller ved å slette appen. Har du spørsmål, kontakt <a href="mailto:adnordbo@gmail.com">adnordbo@gmail.com</a>. Du kan også klage til <a href="https://www.datatilsynet.no">Datatilsynet</a>.</p>
+  <p>Etter personvernforordningen (GDPR) har du blant annet rett til innsyn, retting og sletting. Det meste gjør du selv i appen: rediger eller slett varer, bytt navn eller forlat et delt kjøkken. Bruker du ikke delt kjøkken, har vi ingen opplysninger om deg. Har du spørsmål, kontakt <a href="mailto:adnordbo@gmail.com">adnordbo@gmail.com</a>. Du kan også klage til <a href="https://www.datatilsynet.no">Datatilsynet</a>.</p>
 
   <h2>Barn</h2>
-  <p>Ferskt samler ikke inn opplysninger om noen, heller ikke barn.</p>
+  <p>Ferskt ber ikke om alder og er ikke rettet mot barn. Utenom delt kjøkken samler appen ikke inn opplysninger om noen.</p>
 
   <h2>Endringer</h2>
-  <p>Hvis appen endres slik at nye opplysninger behandles (for eksempel deling av kjøleskap i kollektiv), oppdaterer vi denne erklæringen før endringen tas i bruk, og sier fra i appen.</p>
+  <p>Hvis appen endres slik at nye opplysninger behandles, oppdaterer vi denne erklæringen før endringen tas i bruk, og sier fra i appen.</p>
 
-  <footer>© 2027 Adrian Nordbø · <a href="./">Til forsiden</a></footer>
+  <footer>© 2026 Adrian Nordbø · <a href="./">Til forsiden</a></footer>
 </div>
 </body>
 </html>
